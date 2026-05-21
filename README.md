@@ -1,3 +1,3 @@
-## Hi there 👋
-- 🔭 I’m currently working on data analysis and automation projects using Python, NumPy, Pandas and SQL.
-- 🌱 I’m currently learning advanced data science concepts and machine learning with Python.
+Hi there 👋
+🔭 I’m currently building machine learning models and developing dashboards for company projects 
+🌱 I’m currently focusing on Data Structures & Algorithms (DSA) and advancing my skills in machine learning 
